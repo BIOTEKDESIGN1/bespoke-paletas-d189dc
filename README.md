@@ -16,7 +16,7 @@ You need a computer once. Dragging the folder onto Netlify will not work, becaus
 4. Deploy. Netlify creates the database, its tables and the 90 URSA catalogue numbers.
 5. Open the site at once, enter the setup code and create the Admin login.
 6. **ERP file:** load the Item Ledger Entries export. The first one must start from the first day URSA was supplied to any distributor.
-7. **Distributors:** add names for the customer codes.
+7. **Distributors:** load the ERP Customers list. All customers are added, also those without URSA stock.
 8. **Admin:** create users and tick the distributors each salesperson can see.
 
 Netlify Database needs a credit-based Netlify plan. Check limits and backup days: https://docs.netlify.com/build/data-and-storage/netlify-database/billing-and-usage/
